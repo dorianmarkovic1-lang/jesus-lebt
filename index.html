@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jesus Lebt - Charismatisch & Modern</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Montserrat', sans-serif; }
+    body { color:#333; background:#fff; }
+    header {
+      position: relative;
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1557683316-973673baf926?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8c3Bpcml0dWFsJTIwY2hvcnVjaHxlbnwwfHwwfHw%3D&ixlib=rb-4.0.3&q=80&w=1080') no-repeat center/cover;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+    }
+    header h1 { font-size:4rem; text-shadow: 2px 2px 8px rgba(0,0,0,0.7);}
+    header p { font-size:1.5rem; margin-top:1rem; text-shadow: 1px 1px 5px rgba(0,0,0,0.7);}
+    nav {
+      position: fixed; top:0; width:100%; display:flex; justify-content:center; background:rgba(0,0,0,0.6); padding:1rem; z-index:10;
+    }
+    nav a { color:white; text-decoration:none; margin:0 1rem; font-weight:700; }
+    section { padding:5rem 2rem; max-width:1200px; margin:0 auto; }
+    .grid { display:grid; gap:2rem; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .card { background:white; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.1); overflow:hidden; transition: transform 0.3s;}
+    .card:hover { transform: translateY(-10px);}
+    .card img { width:100%; height:200px; object-fit:cover; }
+    .card h3 { padding:1rem; font-size:1.2rem; }
+    footer { background:#222; color:white; text-align:center; padding:2rem; }
+    @media (max-width:768px){ header h1{font-size:2.5rem;} header p{font-size:1rem;} }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Start</a>
+  <a href="#predigten">Predigten</a>
+  <a href="#lobpreis">Lobpreis</a>
+  <a href="#kontakt">Kontakt</a>
+</nav>
+
+<header id="home">
+  <div>
+    <h1>Jesus Lebt</h1>
+    <p>Erlebe die Kraft Gottes in deinem Leben</p>
+  </div>
+</header>
+
+<section id="predigten">
+  <h2>Predigten</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519455953755-af066f52f1d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Predigt">
+      <h3>Die Kraft des Gebets</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1529253355930-c35e2a3c4f1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Predigt">
+      <h3>Glaube, der bewegt</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1508973370-2a687a6c295d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Predigt">
+      <h3>Frieden in Jesus</h3>
+    </div>
+  </div>
+</section>
+
+<section id="lobpreis">
+  <h2>Lobpreis</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505568794380-9e6b98129a2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Lobpreis">
+      <h3>Gemeinsam singen</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Lobpreis">
+      <h3>Live Lobpreis</h3>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <h2>Kontakt</h2>
+  <p>Adresse: Musterstraße 1, 12345 Stadt</p>
+  <p>Email: info@jesus-lebt.de</p>
+  <p>Telefon: 0123 456789</p>
+</section>
+
+<footer>
+  &copy; 2025 Jesus Lebt | Alle Rechte vorbehalten
+</footer>
+
+</body>
+</html>
